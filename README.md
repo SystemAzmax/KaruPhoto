@@ -25,7 +25,7 @@ The app can be shown in English or Japanese. At first, it is shown in Japanese i
 
 ## Get the app
 
-KaruPhoto will be available for free on the Microsoft Store (in preparation).
+KaruPhoto is available for free from the [Microsoft Store](https://apps.microsoft.com/detail/9P17HTRC7V4L).
 Features such as compressing to a target file size are available in Pro (lifetime or 1-month pass).
 
 ## Requirements

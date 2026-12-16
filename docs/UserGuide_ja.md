@@ -24,7 +24,7 @@
 
 ### 入手する
 
-かるフォトは Microsoft Store から無料で入手できます（公開の準備中です）。Microsoft Store のアプリで「かるフォト」か「KaruPhoto」を検索して、インストールします。
+かるフォトは Microsoft Store から無料で入手できます。[Microsoft Store のかるフォトのページ](https://apps.microsoft.com/detail/9P17HTRC7V4L)を開き（Microsoft Store のアプリで「かるフォト」か「KaruPhoto」を検索してもかまいません）、インストールします。
 目標ファイルサイズでの圧縮などの機能は、Pro（買い切りか 1 か月パス）で使えます（[3. 無料版と Pro](#3-無料版と-pro)）。
 
 ### 起動する

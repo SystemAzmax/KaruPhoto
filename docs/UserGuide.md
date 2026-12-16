@@ -20,11 +20,11 @@ The app can be shown in English or Japanese ([Display language](#display-languag
 ### Requirements
 
 - Windows 10 (version 1809 or later) or Windows 11 (64-bit)
-- To open HEIC photos (such as iPhone photos): "HEIF Image Extensions" and "HEVC Video Extensions" from the Microsoft Store ([HEIC photos can't be opened](#heic-photos-cant-be-opened))
+- To open HEIC photos (such as iPhone photos): "HEIF Image Extension" and "HEVC Video Extensions" from the Microsoft Store ([HEIC photos can't be opened](#heic-photos-cant-be-opened))
 
 ### Get the app
 
-KaruPhoto will be available for free on the Microsoft Store (in preparation). Search for "KaruPhoto" in the Microsoft Store app and install it.
+KaruPhoto is available for free from the Microsoft Store. Open the [KaruPhoto page in the Microsoft Store](https://apps.microsoft.com/detail/9P17HTRC7V4L) (or search for "KaruPhoto" in the Microsoft Store app) and install it.
 Features such as compressing to a target file size are available in Pro (lifetime or 1-month pass) ([3. Free version and Pro](#3-free-version-and-pro)).
 
 ### Start the app
@@ -230,7 +230,7 @@ Purchases are tied to your Microsoft account, so you can use Pro on other PCs wh
 
 ### HEIC photos can't be opened
 
-To open HEIC photos, you need "HEIF Image Extensions" and "HEVC Video Extensions" from the Microsoft Store.
+To open HEIC photos, you need "HEIF Image Extension" and "HEVC Video Extensions" from the Microsoft Store.
 If they aren't installed, a message appears at the top of the window when you add HEIC photos. Use the links in the message to open the Store pages of the two extensions and install them.
 After installing them, restart KaruPhoto.
 

@@ -25,7 +25,7 @@
 
 ## 入手
 
-かるフォトは Microsoft Store から無料で入手できます（公開の準備中です）。
+かるフォトは [Microsoft Store](https://apps.microsoft.com/detail/9P17HTRC7V4L) から無料で入手できます。
 目標ファイルサイズでの圧縮などの機能は、Pro（買い切りか 1 か月パス）で使えます。
 
 ## 動作環境
